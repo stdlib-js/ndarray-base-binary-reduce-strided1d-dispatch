@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-29)
+## Unreleased (2027-01-02)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`ab70d0e`](https://github.com/stdlib-js/stdlib/commit/ab70d0eaa5ce27255a6a848cc26b5559a8c1029d) - correct argument positions and values in error messages [(#18135)](https://github.com/stdlib-js/stdlib/pull/18135)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`ab70d0e`](https://github.com/stdlib-js/stdlib/commit/ab70d0eaa5ce27255a6a848cc26b5559a8c1029d) - **fix:** correct argument positions and values in error messages [(#18135)](https://github.com/stdlib-js/stdlib/pull/18135) _(by Uday Gund)_
 -   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
 -   [`fdbc822`](https://github.com/stdlib-js/stdlib/commit/fdbc82241f30438af95d53f451c1c4cd4523859f) - **chore:** remove unnecessary `format` calls [(#14520)](https://github.com/stdlib-js/stdlib/pull/14520) _(by Philipp Burckhardt)_
 -   [`ad8f9b5`](https://github.com/stdlib-js/stdlib/commit/ad8f9b59d9838fadeac1c3a7d53a5c6cfcf11365) - **bench:** refactor to use string interpolation in `ndarray/base` [(#11431)](https://github.com/stdlib-js/stdlib/pull/11431) _(by Karan Anand)_
@@ -27,12 +38,13 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Abhay Siri A M
 -   Athan Reines
 -   Karan Anand
 -   Philipp Burckhardt
+-   Uday Gund
 
 </section>
 
